@@ -22,5 +22,4 @@ Git Repository Link:
 
 https://github.com/jainvinit0302/s6302-lab2.git
 
-(Replace the link above with your actual GitHub repository)
 
